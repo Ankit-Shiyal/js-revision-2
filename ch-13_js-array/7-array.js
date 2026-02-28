@@ -20,7 +20,7 @@ let alphabet = ["a", "b", "c", "f", "e", "d" ]
 
 console.log("alphabet : ", alphabet.sort());
 
-let num = [1, 5, 3, 7, 2, 4, 6, 9, 8]
+let num = [1, 5, 3, 7, 2, 4, 6, 9, 8,10]
 console.log("number : ", num.sort());
 
 
