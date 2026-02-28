@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: linear-gradient(to top, #fdcbf1 0%, #fdcbf1 1%, #e6dee9 100%);
+        }
+
+        form {
+            background: #ffffff;
+            padding: 25px 30px;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #4a6cf7;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #4a6cf7;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #3956d6;
+        }
+
+        #result {
+            margin-top: 20px;
+            text-align: center;
+            color: #2e7d32;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <form id="bill">
+        <label>Principal Amount:</label><br>
+        <input type="number" placeholder="enter your Amount" id="principal" required><br><br>
+
+        <label>Interest Rate:</label><br>
+        <input type="number" placeholder="enter ate of interest " id="rate" required><br><br>
+
+        <label>Time:</label><br>
+        <input type="number" placeholder="enter time in month" id="time" required><br><br>
+
+        <button type="submit">Calculate</button>
+
+        <h3 id="result"></h3>
+    </form>
+
+
+
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
